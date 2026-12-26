@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "baseUrl": "drawable://",
+  "poses": [
+    {
+      "id": "male_pose_1",
+      "title": "Wall Lean",
+      "gender": "male",
+      "category": "street",
+      "image": "male_pose_1.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "male_pose_2",
+      "title": "Street Walk",
+      "gender": "male",
+      "category": "street",
+      "image": "male_pose_2.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "male_pose_3",
+      "title": "Step Sit",
+      "gender": "male",
+      "category": "casual",
+      "image": "male_pose_3.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "male_pose_4",
+      "title": "Over Shoulder",
+      "gender": "male",
+      "category": "studio",
+      "image": "male_pose_4.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "male_pose_5",
+      "title": "Cuff Adjust",
+      "gender": "male",
+      "category": "formal",
+      "image": "male_pose_5.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "male_pose_6",
+      "title": "Casual Squat",
+      "gender": "male",
+      "category": "street",
+      "image": "male_pose_6.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "female_pose_1",
+      "title": "Wall Lean",
+      "gender": "female",
+      "category": "street",
+      "image": "female_pose_1.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "female_pose_2",
+      "title": "Street Walk",
+      "gender": "female",
+      "category": "street",
+      "image": "female_pose_2.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "female_pose_3",
+      "title": "Step Sit",
+      "gender": "female",
+      "category": "casual",
+      "image": "female_pose_3.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "female_pose_4",
+      "title": "Over Shoulder",
+      "gender": "female",
+      "category": "studio",
+      "image": "female_pose_4.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "female_pose_5",
+      "title": "Hair Tuck",
+      "gender": "female",
+      "category": "formal",
+      "image": "female_pose_5.png",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "female_pose_6",
+      "title": "Garden Twirl",
+      "gender": "female",
+      "category": "casual",
+      "image": "female_pose_6.png",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}
