@@ -1,6 +1,7 @@
 {
   "version": 1,
-  "baseUrl": "drawable://",
+  "baseUrl": "https://raw.githubusercontent.com/itsakssh/happiness/main/",
+  "apiEndpoint": "https://raw.githubusercontent.com/itsakssh/happiness/main/api.json",
   "poses": [
     {
       "id": "male_pose_1",
